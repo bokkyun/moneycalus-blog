@@ -3,10 +3,10 @@ title: "About MoneyCal US"
 slug: "about"
 date: 2026-12-24
 updated: 2026-12-24
-description: "MoneyCal US is an English-language research blog covering US stock breakout pullbacks and macro liquidity with verified scan data, SEC filings, and Federal Reserve releases."
+description: "MoneyCal US is an independent research blog covering US stock breakout pullbacks and macro liquidity, built on verified scan data, SEC filings, and Federal Reserve releases."
 ---
 
-**MoneyCal US** is the English-language research blog of MoneyCal. Its rule is simple: **Breakouts are signals. Numbers decide.** A chart pattern starts the research; volume, price levels, and reported financial numbers either confirm it or rule it out.
+**MoneyCal US** is the US-market research blog of MoneyCal. Its rule is simple: **Breakouts are signals. Numbers decide.** A chart pattern starts the research; volume, price levels, and reported financial numbers either confirm it or rule it out.
 
 ## What we cover
 

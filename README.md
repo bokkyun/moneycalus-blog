@@ -1,6 +1,6 @@
 # MoneyCal US — moneycalus.com
 
-English-language US stock analysis blog: **Breakouts are signals. Numbers decide.**
+US stock analysis blog: **Breakouts are signals. Numbers decide.**
 
 Static HTML site built with the Python standard library and deployed on Cloudflare Pages
 (project `moneycalus-blog`, custom domain `moneycalus.com`).

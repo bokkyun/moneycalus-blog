@@ -2,7 +2,7 @@
   "site": {
     "name": "MoneyCal US",
     "tagline": "Breakouts are signals. Numbers decide.",
-    "description": "English-language analysis of US stock breakouts, pullbacks, and macro liquidity — built on verified market data, SEC filings, and Federal Reserve releases.",
+    "description": "Data-driven setups for breakouts, pullbacks, and macro liquidity — backed by market data, SEC filings, and Fed releases.",
     "url": "https://moneycalus.com",
     "lang": "en",
     "locale": "en_US",
@@ -22,7 +22,7 @@
     "facebook": "https://www.facebook.com/moneycalai.en"
   },
   "analytics": {
-    "measurement_id": ""
+    "measurement_id": "G-0SXERX0ZQM"
   },
   "build": {
     "posts_dir": "posts",

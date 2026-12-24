@@ -113,7 +113,7 @@ def make_og_cover() -> None:
         draw.text((64, y), ln, font=sub, fill=SOFT)
         y += 34
 
-    footer_line(draw, "English edition · moneycalus.com")
+    footer_line(draw, "Independent US stock research")
     img.save(IMG_DIR / "og-cover.png", optimize=True)
 
 
