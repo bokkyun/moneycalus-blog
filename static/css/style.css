@@ -25,7 +25,9 @@
   --radius: 6px;
   --radius-lg: 10px;
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
-    Arial, "Noto Sans", sans-serif;
+    Arial, "Liberation Sans", "DejaVu Sans", "Noto Sans", sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua",
+    Georgia, "Liberation Serif", "Times New Roman", serif;
   --mono: "SFMono-Regular", ui-monospace, Menlo, Consolas, monospace;
   --wrap: 1060px;
   --wrap-narrow: 720px;
@@ -74,8 +76,9 @@ h3,
 h4 {
   margin: 0;
   line-height: 1.22;
-  letter-spacing: -0.02em;
-  font-weight: 750;
+  letter-spacing: -0.012em;
+  font-weight: 700;
+  font-family: var(--font-serif);
 }
 
 p {
