@@ -100,14 +100,14 @@ def make_og_cover() -> None:
     draw.text((126, 66), "MoneyCal US", font=font("LiberationSans-Bold.ttf", 34), fill=WHITE)
 
     kicker = font("LiberationSans-Bold.ttf", 19)
-    draw.text((64, 170), "US STOCK ANALYSIS  ·  BREAKOUTS  ·  LIQUIDITY", font=kicker, fill=MINT)
+    draw.text((64, 170), "US STOCKS  ·  BREAKOUTS  ·  LIQUIDITY", font=kicker, fill=MINT)
 
     title_f = font("LiberationSans-Bold.ttf", 64)
-    draw.text((64, 214), "Breakouts are signals.", font=title_f, fill=WHITE)
-    draw.text((64, 288), "Numbers decide.", font=title_f, fill=MINT)
+    draw.text((64, 214), "The breakout is the signal.", font=title_f, fill=WHITE)
+    draw.text((64, 288), "The numbers make the call.", font=title_f, fill=MINT)
 
     sub = font("LiberationSans-Regular.ttf", 25)
-    lines = wrap(draw, "Verified market scans, SEC financials, and Federal Reserve data — dated, sourced, and explained.", sub, 660)
+    lines = wrap(draw, "Daily market scans, SEC financials, and Fed data. Every number dated and sourced.", sub, 600)
     y = 396
     for ln in lines:
         draw.text((64, y), ln, font=sub, fill=SOFT)
@@ -153,7 +153,7 @@ def main() -> None:
     make_post_thumb(
         "vtrs-breakout-pullback-analysis",
         "Breakout Pullback · Viatris (VTRS)",
-        ["Volume 1.68x confirmed.", "FY2025 net loss: -$3.51B."],
+        ["Breakout on 1.68x volume.", "FY2025 net loss: $3.51B."],
         ["$19.52 close", "BOS $19.51", "1.68x volume", "R:R 1:4.30"],
     )
     make_post_thumb(

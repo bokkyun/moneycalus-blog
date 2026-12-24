@@ -973,13 +973,13 @@ def build(site: Site):
             groups.append('<section class="archive-year"><h2>%s</h2><ul>%s</ul></section>' % (year, items_html))
         list_body = "".join(groups)
     else:
-        list_body = ('<div class="empty-state"><strong>No analyses published yet</strong>'
-                     '<p>The first analysis will appear here as soon as it is published.</p></div>')
+        list_body = ('<div class="empty-state"><strong>Nothing published yet</strong>'
+                     '<p>New research will show up here as soon as it goes live.</p></div>')
     write(out_dir / "posts" / "index.html", site.page(
         "list.html",
         {"list_body": list_body},
-        title="All Analysis | %s" % site.site["name"],
-        description="Every MoneyCal US analysis, newest first: US stock breakout pullbacks, volume checks, SEC financials, and macro liquidity.",
+        title="All Research | %s" % site.site["name"],
+        description="Every MoneyCal US post, newest first: breakout pullbacks in US stocks, volume checks, SEC financials, and macro liquidity.",
         path="/posts/",
         active="posts",
     ))
