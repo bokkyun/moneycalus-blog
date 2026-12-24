@@ -1,0 +1,29 @@
+<article class="post">
+  <div class="wrap wrap-narrow">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="/">Home</a></li>
+        <li><a href="/posts/">Analysis</a></li>
+        <li aria-current="page">{{post_title}}</li>
+      </ol>
+    </nav>
+    <header class="post-head">
+      <p class="post-meta">
+        <span class="post-cat">{{post_category}}</span>
+        <time datetime="{{post_date_iso}}">{{post_date}}</time>
+        <span class="post-updated">{{post_updated}}</span>
+      </p>
+      <h1 class="post-title">{{post_title}}</h1>
+      <p class="post-lede">{{post_description}}</p>
+      {{post_tags}}
+    </header>
+    {{post_summary}}
+    {{post_toc}}
+    <div class="prose">{{post_body}}{{post_faq}}</div>
+    <aside class="disclaimer-box" aria-label="Disclaimer">
+      <p><strong>Not financial advice.</strong> For informational and educational purposes only. This article describes a technical setup and reported financial data; it is not a recommendation to buy or sell any security. Investment decisions and their outcomes are your own responsibility.</p>
+    </aside>
+    {{prev_next}}
+    {{related_posts}}
+  </div>
+</article>

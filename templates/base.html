@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="{{html_lang}}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{title}}</title>
+    <meta name="description" content="{{meta_description}}" />
+    <meta name="author" content="{{author}}" />
+    <link rel="canonical" href="{{canonical}}" />
+    <meta name="robots" content="{{robots}}" />
+    <meta name="theme-color" content="{{theme_color}}" />
+    <link rel="icon" type="image/svg+xml" href="{{favicon_href}}" />
+    <link rel="alternate" type="application/rss+xml" title="{{site_name}}" href="/rss.xml" />
+    <meta property="og:type" content="{{og_type}}" />
+    <meta property="og:locale" content="{{og_locale}}" />
+    <meta property="og:site_name" content="{{site_name}}" />
+    <meta property="og:title" content="{{og_title}}" />
+    <meta property="og:description" content="{{og_description}}" />
+    <meta property="og:url" content="{{canonical}}" />
+    <meta property="og:image" content="{{og_image}}" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{{og_title}}" />
+    {{og_extra}}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{og_title}}" />
+    <meta name="twitter:description" content="{{og_description}}" />
+    <meta name="twitter:image" content="{{og_image}}" />
+    <meta name="twitter:image:alt" content="{{og_title}}" />
+    <link rel="stylesheet" href="{{css_href}}" />
+    {{extra_head}}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    {{banner_top}}
+    {{header}}
+    <main id="main">
+      {{body}}
+    </main>
+    {{footer}}
+    <script src="{{js_href}}" defer></script>
+  </body>
+</html>
