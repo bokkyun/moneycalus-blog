@@ -110,7 +110,7 @@ The MoneyCal Chart Tool draws the same analysis on an interactive chart: trend c
   <a class="cta-inline-btn" href="https://moneycalai.com/chart-tool?lang=en&amp;code=VTRS" target="_blank" rel="noopener">Open VTRS in Chart Tool →</a>
 </div>
 
-You can also track upcoming earnings dates and macro releases on the [MoneyCal Earnings &amp; Signal Calendar](https://moneycalai.com/?lang=en).
+You can also track upcoming earnings dates and macro releases on the [MoneyCal Earnings & Signal Calendar](https://moneycalai.com/?lang=en).
 
 ## Bottom line
 
