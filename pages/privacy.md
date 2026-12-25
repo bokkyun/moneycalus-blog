@@ -2,7 +2,7 @@
 title: "Disclaimer & Privacy Policy"
 slug: "privacy"
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 description: "MoneyCal US disclaimer and privacy policy: not financial advice, data sources and accuracy, third-party links, cookies, advertising, and contact information."
 ---
 
@@ -14,7 +14,7 @@ Nothing on MoneyCal US is a recommendation, solicitation, or offer to buy or sel
 
 ## Data sources and accuracy
 
-We list the date and source of every figure: our daily US stock scan, company filings with the U.S. Securities and Exchange Commission (SEC), and releases from the Federal Reserve (including the H.6 money stock release) and FRED. If a source later revises its data, the new figures may differ from what we published. We check our numbers before publishing, but we can't guarantee that every figure is complete or current when you read it.
+We list the date and source of every figure: our daily Korean and US stock scans, company filings on Korea's DART disclosure system and with the U.S. Securities and Exchange Commission (SEC), and official releases such as the Federal Reserve's H.6 money stock release and FRED. If a source later revises its data, the new figures may differ from what we published. We check our numbers before publishing, but we can't guarantee that every figure is complete or current when you read it.
 
 ## Third-party links
 
