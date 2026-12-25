@@ -168,6 +168,12 @@ def main() -> None:
         ["Breakout on 1.50x volume.", "Profitable, but above the zone."],
         ["$181.88 close", "BOS $181.57", "1.50x volume", "R:R 1:2.13"],
     )
+    make_post_thumb(
+        "whanin-pharmaceutical-016580-breakout-low-pbr",
+        "Korean Stocks · Whanin Pharmaceutical (016580)",
+        ["Operating profit up 115%.", "Trading at half of book."],
+        ["0.48x book", "No debt", "4.02x volume", "KOSPI 016580"],
+    )
     print("wrote og-cover.png and post thumbnails")
 
 
