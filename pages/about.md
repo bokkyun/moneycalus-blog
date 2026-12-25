@@ -2,17 +2,22 @@
 title: "About MoneyCal US"
 slug: "about"
 date: 2026-12-24
-updated: 2026-12-24
-description: "MoneyCal US is an independent research blog on breakout pullbacks in US stocks and macro liquidity, built on our daily scan data, SEC filings, and Federal Reserve releases."
+updated: 2026-12-25
+description: "MoneyCal US explains Korean stocks to English-speaking investors from Seoul, alongside US breakout setups, MoneyCal signals, and the Chart Tool. Every figure is dated and sourced."
 ---
 
-**MoneyCal US** is MoneyCal's research blog for the US market. The idea is simple: **the breakout is the signal, and the numbers make the call.** A chart pattern gets a stock on our radar. Volume, price levels, and reported financials either back it up or knock it out.
+**MoneyCal US** is MoneyCal's English-language research blog. **Korean stocks, explained by a Korean.** I write it from Seoul for investors outside Korea who want to understand Korean companies the way local investors do, and I check every chart against the numbers the company actually reported.
+
+## Who writes this
+
+I'm Bok Kyun Choi, a Korean investor based in Seoul and the developer of MoneyCal, a financial calendar and chart analysis service. I read Korean filings, news, and market data in the original language, and I translate what matters into plain English. The same scanner and Chart Tool I use every day power the setups on this site.
 
 ## What we cover
 
-- **Breakout pullbacks in US stocks.** Every trading day, our scanner runs through the S&P 500 and Nasdaq-100 (516 stocks in the December 23, 2026 scan) looking for stocks that broke through resistance and then pulled back. Breakout volume is checked against the 20-day average.
-- **The numbers behind the chart.** Each stock write-up checks the technical picture against what the company reported to the SEC: revenue, operating income, net income, EPS, total assets, total liabilities, and equity.
-- **Macro liquidity.** We also cover US money supply and liquidity data, starting with the Fed's H.6 release and FRED, because the macro backdrop shapes how much risk the market is willing to take on.
+- **Korean stocks.** KOSPI and KOSDAQ companies, explained from the Korean side: what the business does, what its DART filings say, and what the chart shows.
+- **Korean ADRs and ETFs.** Several Korean companies trade in the US as ADRs, and Korea ETFs trade on US exchanges, so you can follow Korea from a US brokerage account. Our [Guides](/guides/) explain the options.
+- **MoneyCal signals.** Our daily scans flag technical signals and breakout pullbacks. We explain the setups worth a closer look and the ones the numbers knock out.
+- **US stocks and macro.** We still cover breakout pullbacks in the S&P 500 and Nasdaq-100 and US liquidity data such as the Fed's H.6 release. See [US Stocks](/us-stocks/).
 
 ## What counts as a breakout pullback
 
@@ -27,13 +32,13 @@ Our Chart Tool flags a setup only when all of these line up:
 ## What we don't do
 
 - No price predictions, promised targets, or "sure thing" calls.
-- No made-up or estimated numbers. Every figure is dated and tied to a named source: our scan log, the company's SEC filing, or the Federal Reserve release.
+- No made-up or estimated numbers. Every figure is dated and tied to a named source: our scan log, the company's DART or SEC filing, or the official release.
 - No personalized investment advice. **Not financial advice. For informational and educational purposes only.**
 
 ## Tools and updates
 
-- **Chart Tool:** pull up any US ticker to see its trend channel, breakout level, pullback zone, stop, targets, reward-to-risk, and breakout volume. [moneycalai.com/chart-tool?lang=en](https://moneycalai.com/chart-tool?lang=en)
-- **Earnings & Signal Calendar:** US macro releases, earnings dates, and daily signals on one calendar. [moneycalai.com/?lang=en](https://moneycalai.com/?lang=en)
+- **Chart Tool:** pull up any Korean (KOSPI, KOSDAQ) or US stock to see its trend channel, breakout level, pullback zone, stop, targets, reward-to-risk, and breakout volume. [moneycalai.com/chart-tool?lang=en](https://moneycalai.com/chart-tool?lang=en)
+- **Earnings & Signal Calendar:** MoneyCal signals, earnings dates, and macro releases on one calendar. [moneycalai.com/?lang=en](https://moneycalai.com/?lang=en)
 - **Facebook:** new posts and chart highlights. [facebook.com/moneycalai.en](https://www.facebook.com/moneycalai.en)
 
 ## Contact

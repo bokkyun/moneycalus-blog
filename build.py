@@ -618,6 +618,7 @@ class Site:
         self.base_url = self.site["url"].rstrip("/")
         self.posts = collect("posts")
         self.published = [p for p in self.posts if not p["draft"]]
+        self.hubs = [h for h in cfg.get("hubs") or [] if isinstance(h, dict) and h.get("slug")]
         self.pages = collect("pages")
         self.analytics = cfg.get("analytics") or {}
 
@@ -652,6 +653,7 @@ class Site:
         return partial("site-header", {
             "site_name": esc(self.site["name"]),
             "nav_links": "".join(links),
+            "site_tagline": esc(self.site.get("tagline", "")),
             "chart_tool_url": esc(self.links.get("chart_tool", "#")),
         })
 
@@ -979,10 +981,35 @@ def build(site: Site):
         "list.html",
         {"list_body": list_body},
         title="All Research | %s" % site.site["name"],
-        description="Every MoneyCal US post, newest first: breakout pullbacks in US stocks, volume checks, SEC financials, and macro liquidity.",
+        description="Every MoneyCal US post, newest first: Korean stocks explained from Seoul, guides for investing in Korea, US breakout setups, and macro liquidity.",
         path="/posts/",
         active="posts",
     ))
+
+    # ---- Section hubs (Korean Stocks / US Stocks / Guides) -------------
+    for hub in site.hubs:
+        cats = {str(c) for c in hub.get("categories") or []}
+        hub_posts = [p for p in posts if p["category"] in cats]
+        if hub_posts:
+            hub_body = site.cards(hub_posts)
+        else:
+            hub_body = ('<div class="empty-state"><strong>Coming soon</strong><p>%s</p>'
+                        '<p><a href="%s" target="_blank" rel="noopener">Open the Chart Tool</a></p></div>'
+                        % (esc(hub.get("empty", "")), esc(site.links.get("chart_tool_kr") or site.links.get("chart_tool", "#"))))
+        write(out_dir / hub["slug"] / "index.html", site.page(
+            "hub.html",
+            {
+                "hub_kicker": esc(hub.get("kicker", "")),
+                "hub_title": esc(hub.get("title", "")),
+                "hub_intro": esc(hub.get("intro", "")),
+                "hub_body": hub_body,
+                "tools_band": site.tools_band(),
+            },
+            title="%s | %s" % (hub.get("meta_title") or hub.get("title", ""), site.site["name"]),
+            description=hub.get("description", ""),
+            path="/%s/" % hub["slug"],
+            active=hub.get("key", hub["slug"]),
+        ))
 
     # ---- Static pages --------------------------------------------------
     for page_item in site.pages:
@@ -1030,6 +1057,8 @@ def build(site: Site):
     today = datetime.now(KST).strftime("%Y-%m-%d")
     urls = [(site.base_url + "/", today, "1.0")]
     urls.append((site.base_url + "/posts/", today, "0.8"))
+    for hub in site.hubs:
+        urls.append((site.base_url + "/%s/" % hub["slug"], today, "0.8"))
     for p in site.pages:
         urls.append((site.base_url + "/%s/" % p["slug"], iso_date(p["updated"] or p["date"] or today), "0.6"))
     for p in posts:
