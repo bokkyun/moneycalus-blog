@@ -162,6 +162,12 @@ def main() -> None:
         ["US M2 hits a record", "$23.62 trillion."],
         ["+0.39% MoM", "+6.16% YoY", "19 months up", "FRED: record"],
     )
+    make_post_thumb(
+        "ice-breakout-pullback-analysis",
+        "Breakout Pullback · Intercontinental Exchange (ICE)",
+        ["Breakout on 1.50x volume.", "Profitable, but above the zone."],
+        ["$181.88 close", "BOS $181.57", "1.50x volume", "R:R 1:2.13"],
+    )
     print("wrote og-cover.png and post thumbnails")
 
 
