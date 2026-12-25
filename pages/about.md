@@ -3,20 +3,20 @@ title: "About MoneyCal US"
 slug: "about"
 date: 2026-12-24
 updated: 2026-12-25
-description: "MoneyCal US explains Korean stocks to English-speaking investors from Seoul, alongside US breakout setups, MoneyCal signals, and the Chart Tool. Every figure is dated and sourced."
+description: "MoneyCal US explains Korean stocks in plain English, from Seoul, for investors outside Korea. We also cover US breakout setups, MoneyCal signals, and our Chart Tool."
 ---
 
-**MoneyCal US** is MoneyCal's English-language research blog. **Korean stocks, explained by a Korean.** I write it from Seoul for investors outside Korea who want to understand Korean companies the way local investors do, and I check every chart against the numbers the company actually reported.
+**MoneyCal US** is MoneyCal's English-language research blog. **Korean stocks, explained from Seoul.** I write it for investors outside Korea who want to understand Korean companies the way local investors do. Every chart gets checked against the numbers the company actually reported.
 
-## Who writes this
+## Who's behind this
 
-I'm Bok Kyun Choi, a Korean investor based in Seoul and the developer of MoneyCal, a financial calendar and chart analysis service. I read Korean filings, news, and market data in the original language, and I translate what matters into plain English. The same scanner and Chart Tool I use every day power the setups on this site.
+I'm Bok Kyun Choi. I live and invest in Seoul, and I built MoneyCal, a financial calendar and chart analysis app. I read Korean filings, news, and market data in Korean, then translate what matters into plain English. The setups on this site come from the same scanner and Chart Tool I use every day.
 
 ## What we cover
 
-- **Korean stocks.** KOSPI and KOSDAQ companies, explained from the Korean side: what the business does, what its DART filings say, and what the chart shows.
+- **Korean stocks.** KOSPI and KOSDAQ companies, explained by someone on the ground: what the business does, what its filings on DART (Korea's version of EDGAR) say, and what the chart shows.
 - **Korean ADRs and ETFs.** Several Korean companies trade in the US as ADRs, and Korea ETFs trade on US exchanges, so you can follow Korea from a US brokerage account. Our [Guides](/guides/) explain the options.
-- **MoneyCal signals.** Our daily scans flag technical signals and breakout pullbacks. We explain the setups worth a closer look and the ones the numbers knock out.
+- **MoneyCal signals.** Our daily scans flag technical signals and breakout pullbacks. We walk through the setups worth a closer look, and the ones the numbers rule out.
 - **US stocks and macro.** We still cover breakout pullbacks in the S&P 500 and Nasdaq-100 and US liquidity data such as the Fed's H.6 release. See [US Stocks](/us-stocks/).
 
 ## What counts as a breakout pullback

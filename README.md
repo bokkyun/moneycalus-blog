@@ -1,6 +1,6 @@
 # MoneyCal US — moneycalus.com
 
-English research blog: **Korean stocks, explained by a Korean.** Plus US breakout setups, MoneyCal signals, and the Chart Tool.
+English research blog: **Korean stocks, explained from Seoul.** Plus US breakout setups, MoneyCal signals, and the Chart Tool.
 
 Static HTML site built with the Python standard library and deployed on Cloudflare Pages
 (project `moneycalus-blog`, custom domain `moneycalus.com`).

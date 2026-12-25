@@ -981,7 +981,7 @@ def build(site: Site):
         "list.html",
         {"list_body": list_body},
         title="All Research | %s" % site.site["name"],
-        description="Every MoneyCal US post, newest first: Korean stocks explained from Seoul, guides for investing in Korea, US breakout setups, and macro liquidity.",
+        description="Every MoneyCal US post, newest first: Korean stock analysis from Seoul, guides to investing in Korea, US breakout setups, and macro liquidity.",
         path="/posts/",
         active="posts",
     ))

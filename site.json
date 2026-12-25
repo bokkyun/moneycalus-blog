@@ -1,8 +1,8 @@
 {
   "site": {
     "name": "MoneyCal US",
-    "tagline": "Korean stocks, explained by a Korean.",
-    "description": "Korean stocks explained from Seoul for English-speaking investors, plus US breakout setups, MoneyCal signals, and the Chart Tool. Every number is dated and sourced from market data, DART and SEC filings, or official releases.",
+    "tagline": "Korean stocks, explained from Seoul.",
+    "description": "Korean stocks explained in plain English, from Seoul, for investors outside Korea. We also cover US breakout setups, MoneyCal signals, and our Chart Tool. Every number is dated and sourced.",
     "url": "https://moneycalus.com",
     "lang": "en",
     "locale": "en_US",
@@ -63,15 +63,15 @@
       "key": "korea",
       "slug": "korea",
       "kicker": "Korean Stocks",
-      "title": "Korean Stocks, Explained by a Korean",
-      "meta_title": "Korean Stocks for US and Global Investors",
-      "description": "Korean stocks explained from Seoul for English-speaking investors: KOSPI and KOSDAQ companies, Korean ADRs in the US, MoneyCal signals, and Chart Tool setups.",
-      "intro": "I'm a Korean investor in Seoul, and this is where I explain Korean stocks in plain English: what the companies do, what their filings say, and what the chart shows. Each post covers KOSPI and KOSDAQ companies, Korean ADRs listed in the US, and the setups MoneyCal's scanner and Chart Tool flag.",
+      "title": "Korean Stocks, Explained from Seoul",
+      "meta_title": "Korean Stocks for US Investors: Analysis from Seoul",
+      "description": "Korean stocks explained in plain English from Seoul: KOSPI and KOSDAQ companies, Korean ADRs that trade in the US, MoneyCal signals, and Chart Tool setups.",
+      "intro": "I live and invest in Seoul, and this is where I break down Korean stocks in plain English: what the company actually does, what its filings say, and what the chart shows. You'll find KOSPI and KOSDAQ companies, Korean ADRs that trade in the US, and the setups flagged by MoneyCal's scanner and Chart Tool.",
       "categories": [
         "Korean Stocks",
         "Korean ADRs"
       ],
-      "empty": "The first Korean stock posts are on the way. In the meantime, you can open any KOSPI or KOSDAQ stock in the Chart Tool."
+      "empty": "The first Korean stock posts are on the way. Until then, you can pull up any KOSPI or KOSDAQ stock in the Chart Tool."
     },
     {
       "key": "us-stocks",
@@ -80,7 +80,7 @@
       "title": "US Stock Breakouts and Macro",
       "meta_title": "US Stock Breakouts, Pullbacks, and Macro Liquidity",
       "description": "Breakout and pullback setups in S&P 500 and Nasdaq-100 stocks with a volume check and SEC financials, plus US macro liquidity notes.",
-      "intro": "Breakout and pullback setups from our daily scan of the S&P 500 and Nasdaq-100. Every setup has to clear a volume check, and we test it against the company's SEC filings. We also cover US macro data, such as the money supply.",
+      "intro": "Breakout and pullback setups from our daily scan of the S&P 500 and Nasdaq-100. Every setup has to clear a volume check, and we check it against the company's SEC filings. We also cover US macro data, like the money supply.",
       "categories": [
         "Breakout Pullback",
         "US Macro"
@@ -91,10 +91,10 @@
       "key": "guides",
       "slug": "guides",
       "kicker": "Guides",
-      "title": "Guides to Investing in Korean Stocks",
-      "meta_title": "How to Invest in Korean Stocks: Guides",
+      "title": "How to Invest in Korean Stocks",
+      "meta_title": "How to Invest in Korean Stocks from the US",
       "description": "Plain-English guides to investing in Korean stocks: buying them from a US brokerage account, Korean ADRs and ETFs, KOSPI vs. KOSDAQ, and Korean market hours.",
-      "intro": "Plain-English guides for investors outside Korea: how to buy Korean stocks from a US brokerage account through ADRs, ETFs, or direct Korea Exchange access, how KOSPI and KOSDAQ differ, and when the Korean market is open in your time zone.",
+      "intro": "Plain-English guides for investors outside Korea. Learn how to buy Korean stocks from a US brokerage account (through ADRs, ETFs, or direct access to the Korea Exchange), how KOSPI and KOSDAQ differ, and when Korea's market is open in your time zone.",
       "categories": [
         "Guides"
       ],
