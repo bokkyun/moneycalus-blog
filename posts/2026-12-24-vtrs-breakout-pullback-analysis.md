@@ -76,6 +76,32 @@ The volume check shows buyers showed up for the breakout. The SEC filings show a
 
 In other words, a company with **$14.25B in annual revenue** lost **$2.66B at the operating level** and **$3.51B on the bottom line** in FY2025, and its liabilities are **1.53 times its equity**. These are reported results, not forecasts. They're also why this reads as a short-term trade with a hard stop, not a long-term investment case.
 
+### Where the $3.5B loss came from
+
+Most of it was an accounting charge. Viatris's 2025 results include a **$2.9 billion goodwill impairment**, a write-down of what it had paid for past acquisitions. That's a non-cash charge, so $2.9 billion didn't leave the bank account.
+
+That doesn't make the business healthy, though. In the third quarter of 2026, with no charge that size, Viatris still reported a **$325.3 million net loss**, compared with $128.2 million a year earlier. Revenue was flat at $3.75 billion. On the plus side, the company raised the midpoints of its 2026 forecasts, to $14.8 billion for revenue and $4.5 billion for adjusted EBITDA.
+
+## December 24 update: every signal on one page
+
+VTRS closed at **$19.58** on December 24, 0.8% above the pullback zone. Out of 518 US stocks we checked that day, it was the only one that passed every condition of our pullback test. Its price also set off **17 technical signals** in the month from November 24.
+
+Here's where each indicator stood at the close. The pass, weak, and neutral labels are our reading, not a score from the tool.
+
+| Indicator | December 24 close | Reading |
+| --- | --- | --- |
+| Breakout and volume | Above $19.51 on 1.68x volume (Nov 6) | Pass |
+| Pullback test | 0.8% above the $18.64 to $19.43 zone | Pass |
+| 60-day average | $19.21, price above | Pass |
+| 20-day average | $19.75, price below | Weak |
+| MACD (12, 26, 9) | Below its signal line | Weak |
+| RSI (14) | 49 | Neutral |
+| Stochastic (14, 3) | 48 | Neutral |
+| CCI (20) | -47 | Neutral |
+| Bollinger Bands | Just below the middle band | Neutral |
+
+Three pass, two are weak, and four are neutral. A pullback setup tells you where the price is. It doesn't promise that the price will go up.
+
 ## The bull case and the bear case
 
 **What's working for the setup**
@@ -123,4 +149,6 @@ That makes VTRS a setup with a clear stop at $18.37 and clear levels where it br
 - MoneyCal US daily US stock scan, December 23, 2026 close: 516 stocks analyzed from the S&P 500 and Nasdaq-100 (518 listed; 2 skipped for insufficient price history); 404 signals across 224 stocks; four breakout-pullback candidates (VTRS, OMC, KR, DXCM), one of which passed the volume check (VTRS).
 - Viatris daily price and volume data through December 23, 2026: breakout-day volume of 14,534,000 vs. a 20-day average of 8,674,345 (1.68x); October 30 high of $19.51; November 6 close of $19.91; November 12 high of $21.20; December 16 low of $18.58; December 23 close of $19.52.
 - SEC financial data for Viatris: FY2025 revenue of $14.2504B, operating income of -$2.6631B, net income of -$3.5149B, and EPS of -$3.00; balance sheet as of September 30, 2026: assets of $34.68B, liabilities of $21.00B, and equity of $13.69B (liabilities-to-equity of 153.4%).
+- Viatris [third-quarter 2026 results](https://newsroom.viatris.com/2026-11-05-Viatris-Reports-Third-Quarter-2026-Financial-Results) (November 5, 2026), including the footnote on the 2025 goodwill impairment.
+- December 24 update: Yahoo Finance daily prices through December 24, 2026, run through MoneyCal's signal rules.
 - Technical levels (breakout level, pullback zone, stop, targets, reward-to-risk, and trend) come from the MoneyCal price-action engine, using 120 daily bars.
