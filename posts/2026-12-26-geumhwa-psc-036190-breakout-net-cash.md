@@ -21,6 +21,17 @@ draft: false
 
 Most US investors have never heard of **Geumhwa PSC (KOSDAQ: 036190)**, and that's part of the appeal. It's a 45-year-old Korean company that keeps power plants running. It just tripled its quarterly operating profit, it pays a dividend of more than 4.5%, and it has so much cash that the rest of the business is valued at well under ₩100B. On December 23, it broke out on **2.9x** its average volume, and MoneyCal's scanner caught **seven buy signals** in a single day. As usual, the entry is the hard part. Here's the full picture.
 
+<div class="yt-lite-wrap" style="max-width:420px;margin:0 auto;">
+<button type="button" class="yt-lite" data-yt="nZU-LpYhRmo" aria-label="Play the Geumhwa PSC (036190) video from YouTube" style="position:relative;display:block;width:100%;aspect-ratio:4 / 5;padding:0;border:1px solid #cfcabd;border-radius:10px;overflow:hidden;background:#0c1110;cursor:pointer;">
+<img src="/static/img/posts/geumhwa-psc-036190-breakout-net-cash-video-thumb.jpg" alt="Geumhwa PSC (036190) video cover: 2.90x volume spike, MACD and 20-day moving average breakout, seven bullish signals in one day" width="720" height="900" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;border:0;" />
+<span aria-hidden="true" style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,0.62);display:flex;align-items:center;justify-content:center;"><svg width="34" height="34" viewBox="0 0 24 24" fill="#ffffff"><path d="M8 5v14l11-7z"/></svg></span>
+</button>
+</div>
+<script>
+document.querySelectorAll('button.yt-lite').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';f.title=b.getAttribute('aria-label');f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';f.allowFullscreen=true;f.style.cssText='display:block;width:100%;aspect-ratio:4 / 5;border:1px solid #cfcabd;border-radius:10px;background:#0c1110;';b.parentNode.replaceChild(f,b);});});
+</script>
+<p style="margin:0.5rem 0 0;text-align:center;font-size:0.88rem;color:#6f766f;line-height:1.55;">Geumhwa PSC (036190) in 85 seconds, with sound. Prices as of the December 24 close.<br />Press play to watch it here, or <a href="https://www.youtube.com/shorts/nZU-LpYhRmo" target="_blank" rel="noopener">watch on YouTube</a>.</p>
+
 ## The setup at a glance
 
 All prices are in Korean won as of the **December 24, 2026 close**. The Korean market was closed on December 25 for Christmas. Dollar figures use roughly ₩1,340 per dollar and are rounded.
