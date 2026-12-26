@@ -174,6 +174,12 @@ def main() -> None:
         ["Operating profit up 115%.", "Trading at half of book."],
         ["0.48x book", "No debt", "4.02x volume", "KOSPI 016580"],
     )
+    make_post_thumb(
+        "geumhwa-psc-036190-breakout-net-cash",
+        "Korean Stocks · Geumhwa PSC (036190)",
+        ["Q3 operating profit tripled.", "Net cash: 60% of market cap."],
+        ["0.52x book", "4.56% yield", "2.9x volume", "KOSDAQ 036190"],
+    )
     print("wrote og-cover.png and post thumbnails")
 
 
