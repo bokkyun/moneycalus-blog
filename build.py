@@ -454,7 +454,7 @@ def fmt_date(value: str) -> str:
             dt = datetime.strptime(raw[: len("2026-01-01 00:00")].strip(), pattern)
         except ValueError:
             continue
-        return dt.strftime("%B %-d, %Y")
+        return "%s %d, %d" % (dt.strftime("%B"), dt.day, dt.year)
     return value
 
 
