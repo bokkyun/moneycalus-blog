@@ -735,7 +735,7 @@ class Site:
             "site_name": esc(self.site["name"]),
             "theme_color": esc(self.site.get("theme_color", "#16382d")),
             "favicon_href": "/static/img/favicon.svg",
-            "css_href": "/static/css/style.css?v=3",
+            "css_href": "/static/css/style.css?v=4",
             "js_href": "/static/js/main.js?v=1",
             "header": self.header(active),
             "banner_top": self.banner(),

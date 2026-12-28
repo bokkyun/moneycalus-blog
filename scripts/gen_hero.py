@@ -49,15 +49,21 @@ def draw(c, out):
         d.text((AX - 19, y(t) - 1), tick(t), font=font(25, False), fill=GREY, anchor="rm"); t += step
     a, b, by, py = y(c["hi"]), y(c["lo"]), y(c["breakout"]), y(c["price"])
     h, inside = b - a, c["lo"] <= c["price"] <= c["hi"]
-    if h < 100:
+    if h < 64:
         raise SystemExit(f'{c["name"]}: zone box too thin ({h:.0f}px)')
     d.rounded_rectangle((358, a + 5, RIGHT + 5, b + 6), 16, fill=SHADOW)
     d.rounded_rectangle((353, a, RIGHT, b), 16, fill=BOX, outline=INK, width=5)
-    # keep the zone text on the side of the box away from the price tag
-    low = inside and py > (a + b) / 2
-    p1, p2 = (.18, .46) if low else (.54, .82) if inside else (.30, .68)
-    d.text((760, a + h * p1), c["zone"], font=font(int(min(36, h * .24))), fill=INK, anchor="mm")
-    d.text((760, a + h * p2), f'{m(c["lo"])} – {m(c["hi"])}', font=font(int(min(54, h * .36))), fill=BLUE, anchor="mm")
+    rng = f'{m(c["lo"])} – {m(c["hi"])}'
+    if h < 125:  # thin box: label and range on one line
+        z, f1, f2 = c["zone"] + "  ", font(32), font(46)
+        x = 760 - (d.textlength(z, font=f1) + d.textlength(rng, font=f2)) / 2
+        d.text((x, (a + b) / 2 - 2), z, font=f1, fill=INK, anchor="lm")
+        d.text((x + d.textlength(z, font=f1), (a + b) / 2 - 3), rng, font=f2, fill=BLUE, anchor="lm")
+    else:  # keep the text on the side of the box away from the price tag
+        low = inside and py > (a + b) / 2
+        p1, p2 = (.18, .46) if low else (.54, .82) if inside else (.30, .68)
+        d.text((760, a + h * p1), c["zone"], font=font(int(min(36, h * .24))), fill=INK, anchor="mm")
+        d.text((760, a + h * p2), rng, font=font(int(min(54, h * .36))), fill=BLUE, anchor="mm")
     dashed(d, by, "#857d70", 5)
     d.text((AX + 14, by - 24 if (py > by or by - py > 74) else by + 24), f'{c["bword"]} {m(c["breakout"])}', font=font(27), fill=GREY, anchor="lm")
     dashed(d, y(c["stop"]), RED, 7, 940)

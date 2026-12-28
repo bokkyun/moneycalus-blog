@@ -1,7 +1,37 @@
 {
   "sk-hynix-stock-down-61-percent-record-profit": {
-    "name": "SK hynix", "code": "000660", "currency": "₩", "badge": "Dec 28, 2026", "fact": "Profit x7 · Stock -61%",
-    "day": "Dec 28 close", "price": 1134000, "breakout": 1267000, "bword": "Not broken yet:", "lo": 1101000, "hi": 1245000,
-    "stop": 1061280, "sword": "Stop", "zone": "Watch zone (before breakout)", "note": "No breakout yet, so no entry signal"
+    "name": "SK hynix",
+    "code": "000660",
+    "currency": "₩",
+    "badge": "Dec 28, 2026",
+    "fact": "Profit x7 · Stock -61%",
+    "day": "Dec 28 close",
+    "price": 1134000,
+    "breakout": 1267000,
+    "bword": "Not broken yet:",
+    "lo": 1101000,
+    "hi": 1245000,
+    "stop": 1061280,
+    "sword": "Stop",
+    "zone": "Watch zone (before breakout)",
+    "note": "No breakout yet, so no entry signal"
+  },
+  "nike-stock-down-50-percent-pullback": {
+    "name": "Nike",
+    "code": "NKE",
+    "currency": "$",
+    "decimals": 2,
+    "badge": "Dec 24, 2026",
+    "fact": "Stock -50% · Yield 4.9%",
+    "day": "Dec 24 close",
+    "price": 33.29,
+    "breakout": 37.43,
+    "bword": "Not broken yet:",
+    "lo": 31.33,
+    "hi": 33.01,
+    "stop": 30.75,
+    "sword": "Stop",
+    "zone": "Watch zone",
+    "note": "No breakout yet, so no entry signal"
   }
 }

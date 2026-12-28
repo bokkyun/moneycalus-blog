@@ -6,6 +6,13 @@ updated: 2026-12-28
 category: "US Stocks"
 description: "Nike (NKE) has lost half its value since January and yields 4.9%, but it isn't a pullback setup yet. Here's the $37.43 level it has to clear, what earnings say, and the catch in the dividend."
 tags: [NKE, Nike, US Stocks, Earnings, Dividend, Pullback, Resistance, Chart Signals]
+hook: "Half price since January. **Is this the pullback?** Not yet."
+thumb_alt: "Nike price levels on December 24, 2026: close $33.29, just above the $31.33 to $33.01 watch zone, breakout line $37.43 not broken yet, stop $30.75"
+easy:
+  - What does it do? :: It sells shoes and sportswear. **Shoes bring in 61%** of its sales.
+  - Why are people watching it? :: The stock has **dropped by half** since January, and it pays a 4.9% dividend.
+  - Where is the price now? :: **$33.29**. It hasn't closed above $37.43, so there's **no entry signal yet**.
+  - What's the catch? :: Sales and profit are still falling, and the dividend is **bigger than the profit** Nike expects this year.
 summary:
   - Nike closed at $33.29 on December 24, 2026, down 50.4% from its 2026 high close of $67.08 on January 13.
   - By MoneyCal's rules, a pullback comes after a breakout. Nike hasn't closed above resistance at $37.43, so $31.33 to $33.01 is a watch zone, not a buy zone.
@@ -20,23 +27,7 @@ faq:
 draft: false
 ---
 
-**Nike is down 50% since January. Is this the pullback? Not yet.**
-
-A falling stock isn't automatically a pullback. In a pullback setup, the breakout comes first and the dip comes second. Nike (NKE) has had the drop, but not the breakout.
-
-It does look tempting: a famous brand at half price, with a 4.9% dividend. So here's what's missing, first the short version and then the details.
-
-## Why it isn't a pullback yet
-
-MoneyCal's chart tool checks three things, in this order:
-
-| Step | What has to happen | Nike on December 24 |
-| --- | --- | --- |
-| 1. Breakout | A close above resistance at **$37.43** | Not yet. It closed at $33.29 |
-| 2. Volume | At least **1.5x** the 20-day average on the breakout day | Not tested |
-| 3. Pullback | A dip back into the zone | Can't happen until step 1 |
-
-The $37.43 level is the November 27 high, about **12.4%** above the current price. Until then, MoneyCal marks **$31.33 to $33.01** as a *watch zone*. These levels are recalculated as prices change.
+<p class="level"><b>Step 1</b> Start with the chart</p>
 
 ## Half price since January
 
@@ -47,6 +38,60 @@ The $37.43 level is the November 27 high, about **12.4%** above the current pric
 - **December 24:** close of **$33.29**, up 4.9% from that low
 
 To get back to its January high, Nike would need to gain about **102%**. A 50% loss takes a double to undo.
+
+## Why it isn't a pullback yet
+
+A falling stock isn't automatically a pullback. In a pullback setup, the breakout comes first and the dip comes second. Nike has had the drop, but not the breakout.
+
+MoneyCal's chart tool checks three things, in this order:
+
+| What has to happen | Nike on December 24 |
+| --- | --- |
+| **1. Breakout:** a close above $37.43 | Not yet. It closed at $33.29 |
+| **2. Volume:** at least 1.5x the 20-day average that day | Not tested |
+| **3. Pullback:** a dip back into the zone | Can't happen until step 1 |
+
+The $37.43 level is the November 27 high, about **12.4%** above the current price. Until then, MoneyCal marks **$31.33 to $33.01** as a *watch zone*. These levels are recalculated as prices change.
+
+## The levels, and the thin reward
+
+| MoneyCal level | Price | From $33.29 |
+| --- | ---: | ---: |
+| Resistance | $37.43 | +12.4% |
+| First target | $33.99 | +2.1% |
+| **December 24 close** | **$33.29** | |
+| Watch zone | $31.33 to $33.01 | just below |
+| Stop | $30.75 | -7.6% |
+
+From the current price, the chart's levels imply risking **$2.54** to make **$0.70** to the first target. The risk is more than three times the reward.
+
+<div class="cta-inline">
+  <p class="cta-inline-title">MoneyCal Chart Tool</p>
+  <p class="cta-inline-text">See resistance, pullback zones, and breakout volume for US and Korean stocks.</p>
+  <a class="cta-inline-btn" href="https://moneycalai.com/chart-tool?lang=en&amp;code=NKE" target="_blank" rel="noopener">See Nike on the Chart Tool →</a>
+</div>
+
+## What the indicators say
+
+MoneyCal's scanner rules flagged **9 signals** between November 24 and December 24. Most were short-term bounce signals, such as Stochastic crosses.
+
+The heaviest trading tells a different story. On **December 18**, the day after earnings, volume was **3.0x** the 20-day average, and the stock **fell 6.6%**.
+
+| Signal | Reading on December 24 | Our reading |
+| --- | --- | --- |
+| Breakout | Needs a close above $37.43 | Not yet |
+| Pullback test | No breakout yet | Not yet |
+| 20-day average | $34.31, price below | Weak |
+| 60-day average | $35.98, price below | Weak |
+| MACD | Below its signal line | Weak |
+| RSI (14) | 43 | Neutral |
+| Stochastic | 48, and rising | Neutral |
+| CCI (20) | -73 | Neutral |
+| Bollinger Bands | Below the middle band | Neutral |
+
+That's **zero** passes. The labels are our own summary, not a score from the app.
+
+<p class="level"><b>Step 2</b> Then the numbers</p>
 
 ## What Nike sells
 
@@ -88,37 +133,52 @@ The balance sheet is solid: Nike holds slightly more cash and short-term investm
 
 The dividend needs a closer look. Nike expects adjusted EPS of **$1.15 to $1.35** for fiscal 2027. The dividend is **$1.64**. That means it's on track to pay out more than it earns this year. It has the cash to do that for a while, but not forever. A high yield can also simply mean the price has dropped a lot.
 
-## What the chart says
+<p class="level"><b>Step 3</b> Now go deeper</p>
 
-MoneyCal's scanner rules flagged **9 signals** between November 24 and December 24. Most were short-term bounce signals, such as Stochastic crosses.
+## Where the weakness is
 
-The heaviest trading tells a different story. On **December 18**, the day after earnings, volume was **3.0x** the 20-day average, and the stock **fell 6.6%**.
+Every region shrank last quarter, but not by the same amount.
 
-| Signal | Reading on December 24 | Our reading |
-| --- | --- | --- |
-| Breakout | Needs a close above $37.43 | Not yet |
-| Pullback test | No breakout yet | Not yet |
-| 20-day average | $34.31, price below | Weak |
-| 60-day average | $35.98, price below | Weak |
-| MACD | Below its signal line | Weak |
-| RSI (14) | 43 | Neutral |
-| Stochastic | 48, and rising | Neutral |
-| CCI (20) | -73 | Neutral |
-| Bollinger Bands | Below the middle band | Neutral |
+| Region or brand | Revenue | Total | Footwear | Apparel |
+| --- | ---: | ---: | ---: | ---: |
+| North America | $5.21B | -8% | -6% | -10% |
+| Europe, Middle East & Africa | $2.98B | -12% | -16% | -7% |
+| Greater China | $1.01B | **-29%** | **-33%** | -20% |
+| Asia Pacific & Latin America | $1.61B | -3% | -6% | +2% |
+| Converse | $0.22B | -27% | | |
 
-That's **zero** passes. The labels are our own summary, not a score from the app.
+In dollars, North America and EMEA each lost more than $415 million in sales, and Greater China lost $409 million. China gets the headlines because it's a much smaller business losing about the same amount.
 
-## The catch
+## Stores, websites, and other retailers
 
-| MoneyCal level | Price | From $33.29 |
+Nike sells in two ways: to other retailers (wholesale), and directly through its own stores, apps, and websites.
+
+| NIKE Brand channel | Revenue | Change |
 | --- | ---: | ---: |
-| Resistance | $37.43 | +12.4% |
-| First target | $33.99 | +2.1% |
-| **December 24 close** | **$33.29** | |
-| Watch zone | $31.33 to $33.01 | just below |
-| Stop | $30.75 | -7.6% |
+| Wholesale | $6.6B | -12% |
+| NIKE Direct | $4.2B | -9% |
+| Direct: digital | | -13% |
+| Direct: Nike-owned stores | | -4% |
 
-From the current price, the chart's levels imply risking **$2.54** to make **$0.70** to the first target. The risk is more than three times the reward.
+Nike's own stores held up best. Digital was the weak spot in the direct business. In Greater China, wholesale revenue fell 39%.
+
+## The dividend math, one quarter at a time
+
+Last quarter, Nike paid about **$617 million** in dividends and earned **$543 million**. Cash and short-term investments fell by about $1.3 billion from a year earlier, to $7.1 billion.
+
+For the full fiscal year, Nike plans about **$2.4 billion** in dividends. That isn't an emergency for a company with this much cash. But if profit doesn't recover, something has to give eventually: the dividend, the cash pile, or the debt level.
+
+## The turnaround plan
+
+In October 2026, Nike announced a cost-cutting program called **Pace**.
+
+- **Target:** about $2.5 billion a year in savings by fiscal 2031
+- **Cost:** about $1.3 billion in pre-tax charges, including $0.3 billion already booked in fiscal 2026
+- **Timing:** savings start this fiscal year but build mostly in fiscal 2029 and 2030
+
+For this fiscal year, Nike kept its forecast unchanged: revenue down by a high-single-digit percentage, and an adjusted operating margin of about 6%. Last quarter's margin was 7.4%, so the forecast leaves room for weaker quarters ahead.
+
+Management isn't promising a quick fix. CEO Elliott Hill said it will take time for the progress to show up in overall results.
 
 ## What would change the picture
 
@@ -138,17 +198,11 @@ From the current price, the chart's levels imply risking **$2.54** to make **$0.
 
 We couldn't confirm a date for Nike's next earnings report. Last year's third-quarter report came on March 31, so late March is a fair guess. The quarter itself ends on February 28, 2027.
 
-<div class="cta-inline">
-  <p class="cta-inline-title">MoneyCal Chart Tool</p>
-  <p class="cta-inline-text">See resistance, pullback zones, and breakout volume for US and Korean stocks.</p>
-  <a class="cta-inline-btn" href="https://moneycalai.com/chart-tool?lang=en&code=NKE" target="_blank" rel="noopener">See Nike on the Chart Tool →</a>
-</div>
-
-For a stock that did pass the pullback test, see [Viatris](/posts/vtrs-breakout-pullback-analysis/). For another big drop without a breakout, see [Nvidia](/posts/nvidia-stock-down-41-percent-sales-doubled/).
-
 ## The bottom line
 
 Nike is half the price it was in January, and it has the cash to wait for a turnaround. But sales and profit are still falling, and the chart hasn't broken out. The first number to watch is **$37.43**. Until Nike closes above it on strong volume, this is a stock to watch and not a setup that has passed the test.
+
+For a stock that did pass the pullback test, see [Viatris](/posts/vtrs-breakout-pullback-analysis/). For another big drop without a breakout, see [Nvidia](/posts/nvidia-stock-down-41-percent-sales-doubled/).
 
 ## Sources and data notes
 
