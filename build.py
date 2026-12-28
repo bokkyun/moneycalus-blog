@@ -532,6 +532,9 @@ def collect(kind: str) -> list:
             "body_html": body_html,
             "summary": _as_list(meta.get("summary")),
             "faq": parse_faq(meta.get("faq")),
+            "hook": str(meta.get("hook") or "").strip(),
+            "thumb_alt": str(meta.get("thumb_alt") or "").strip(),
+            "easy": [tuple(p.strip() for p in x.split("::", 1)) for x in _as_list(meta.get("easy")) if "::" in x],
             "toc": re.findall(r'<h2 id="(sec-\d+)">(.*?)</h2>', body_html),
         })
     items.sort(key=lambda it: (iso_date(it["date"]), it["slug"]), reverse=True)
@@ -546,15 +549,38 @@ def summary_html(items: list) -> str:
             '<p class="tldr-title">Key takeaways</p><ul>%s</ul></section>' % lis)
 
 
-def toc_html(toc: list, has_faq: bool) -> str:
+def hero_html(post: dict, thumb: str | None) -> str:
+    """Hook line plus the character chart thumbnail. Only for posts with a `hook`."""
+    if not post["hook"]:
+        return ""
+    figure = ""
+    if thumb:
+        figure = ('<figure class="post-hero-figure"><img src="%s" alt="%s" width="1200" height="630" '
+                  'fetchpriority="high" decoding="async" /></figure>'
+                  % (esc(thumb), esc(post["thumb_alt"] or post["title"])))
+    return ('<section class="post-hero" aria-label="At a glance"><p class="post-hero-hook">%s</p>%s</section>'
+            % (inline(post["hook"]), figure))
+
+
+def easy_html(items: list) -> str:
+    """Plain-English question and answer box under the hero. Frontmatter `easy`: "question :: answer"."""
+    if not items:
+        return ""
+    rows = "".join('<div class="easy-item"><p class="easy-q">%s</p><p class="easy-a">%s</p></div>'
+                   % (inline(q), inline(a)) for q, a in items)
+    return ('<section class="easy" aria-label="The 30-second version">'
+            '<p class="easy-title">The 30-second version</p>%s</section>' % rows)
+
+
+def toc_html(toc: list, has_faq: bool, opened: bool = True) -> str:
     entries = list(toc)
     if has_faq:
         entries.append(("faq", "Frequently asked questions"))
     if len(entries) < 3:
         return ""
     lis = "".join('<li><a href="#%s">%s</a></li>' % (anchor, label) for anchor, label in entries)
-    return ('<details class="toc" open><summary>Contents</summary>'
-            '<nav aria-label="Table of contents"><ol>%s</ol></nav></details>' % lis)
+    return ('<details class="toc"%s><summary>Contents</summary>'
+            '<nav aria-label="Table of contents"><ol>%s</ol></nav></details>' % (" open" if opened else "", lis))
 
 
 def faq_html(pairs: list) -> str:
@@ -709,7 +735,7 @@ class Site:
             "site_name": esc(self.site["name"]),
             "theme_color": esc(self.site.get("theme_color", "#16382d")),
             "favicon_href": "/static/img/favicon.svg",
-            "css_href": "/static/css/style.css?v=2",
+            "css_href": "/static/css/style.css?v=3",
             "js_href": "/static/js/main.js?v=1",
             "header": self.header(active),
             "banner_top": self.banner(),
@@ -931,19 +957,30 @@ def build(site: Site):
             '<meta property="article:modified_time" content="%s" />' % modified,
             '<meta property="article:section" content="%s" />' % esc(post["category"] or "Analysis"),
         ] + ['<meta property="article:tag" content="%s" />' % esc(str(t)) for t in post_tags]
+        # Easy layout: hook and chart, plain answers, then steps that get more detailed.
+        easy = easy_html(post["easy"])
+        lede = '<p class="post-lede">%s</p>%s' % (esc(post["description"]), tag_list(post["tags"]))
+        body, summary = post["body_html"], summary_html(post["summary"])
+        if easy:
+            mark = '<p class="level">'
+            cut = body.find(mark, body.find(mark) + 1)
+            if cut > 0:
+                body, summary = body[:cut] + summary + body[cut:], ""
+            body, lede = body + lede, ""
         page_html = site.page(
             "post.html",
             {
+                "post_hero": hero_html(post, thumb),
+                "post_lede_block": lede,
+                "post_easy": easy,
                 "post_title": esc(post["title"]),
-                "post_description": esc(post["description"]),
                 "post_category": esc(post["category"] or "Analysis"),
                 "post_date": esc(fmt_date(post["date"])),
                 "post_date_iso": esc(published),
                 "post_updated": ("Updated " + esc(fmt_date(post["updated"]))) if post["updated"] else "",
-                "post_tags": tag_list(post["tags"]),
-                "post_summary": summary_html(post["summary"]),
-                "post_toc": toc_html(post["toc"], bool(post["faq"])),
-                "post_body": post["body_html"],
+                "post_summary": summary,
+                "post_toc": toc_html(post["toc"], bool(post["faq"]), opened=not easy),
+                "post_body": body,
                 "post_faq": faq_html(post["faq"]),
                 "prev_next": ('<nav class="post-nav">%s</nav>' % "".join(prev_next)) if prev_next else "",
                 "related_posts": site.related_section(post),

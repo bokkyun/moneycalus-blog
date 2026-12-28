@@ -29,6 +29,17 @@ python3 check.py                # verify no Hangul, links, metadata, JSON-LD, si
 3. Run `python3 build.py && python3 check.py`.
 4. Commit and push `main` — Cloudflare Pages deploys automatically (build command empty, output directory `dist`).
 
+## Stock post layout (from 2026-12-28)
+
+Easy at the top, more detailed further down, built around the chart.
+
+1. Frontmatter `hook` (one curious line), `thumb_alt`, and `easy` (four `question :: answer` lines: what it does, why people watch it, where the price is now, the catch).
+2. Character chart thumbnail: add the slug to `scripts/heroes.json`, then run `python scripts/gen_hero.py <slug>` (writes `static/img/thumbs/<slug>.png`).
+3. Body in three steps, each opened by `<p class="level"><b>Step 1</b> Start with the chart</p>`: chart and signals, then price and results, then the deeper material. The key takeaways box is placed before step 2 automatically.
+4. If the stock has not broken out yet, say "watch zone" and "no entry signal yet", never "pullback zone".
+
+Posts without `hook` and `easy` keep the old layout.
+
 ## Links
 
 - Chart Tool: https://moneycalai.com/chart-tool?lang=en

@@ -1327,3 +1327,22 @@ p {
     padding: 7px 7px;
   }
 }
+
+/* Easy layout: hook, character chart, plain answers, steps */
+.post-hero { margin: 18px 0 0; }
+.post-hero-hook { margin: 0 0 14px; font-size: clamp(22px, 4.4vw, 31px); font-weight: 800; line-height: 1.32; letter-spacing: -0.02em; color: var(--text); }
+.post-hero-hook strong, .easy-a strong { font-weight: inherit; background: linear-gradient(transparent 60%, #ffe26a 60%); }
+.easy-a strong { font-weight: 700; }
+.post-hero-figure { margin: 0; border: 1px solid var(--border-strong); border-radius: 10px; overflow: hidden; background: #f7f3ea; }
+.post-hero-figure img { display: block; width: 100%; height: auto; }
+.easy { margin: 0 0 22px; padding: 20px 20px 10px; background: #fffdf7; border: 1px solid #e4dcc6; border-top: 3px solid var(--text); border-radius: 8px; }
+.easy-title { margin: 0 0 6px; font-size: 14px; font-weight: 800; color: var(--deep); }
+.easy-item { padding: 13px 0; }
+.easy-item + .easy-item { border-top: 1px dashed #e4dcc6; }
+.easy-q { margin: 0 0 4px; font-size: 14.5px; font-weight: 700; color: var(--muted); }
+.easy-a { margin: 0; font-size: 18px; line-height: 1.55; color: var(--text); }
+.prose > .level { display: flex; align-items: center; gap: 10px; margin: 2.8em 0 -1.2em; font-size: 14px; font-weight: 800; color: var(--deep); }
+.level::after { content: ""; flex: 1; height: 2px; background: #e4dcc6; }
+.level b { padding: 4px 12px; border: 2px solid var(--text); border-radius: 999px; background: #ffe26a; color: var(--text); white-space: nowrap; }
+.prose > .tldr { margin: 2.4em 0 0; }
+.prose > .post-lede { margin-top: 2.4em; }

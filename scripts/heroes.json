@@ -1,0 +1,7 @@
+{
+  "sk-hynix-stock-down-61-percent-record-profit": {
+    "name": "SK hynix", "code": "000660", "currency": "₩", "badge": "Dec 28, 2026", "fact": "Profit x7 · Stock -61%",
+    "day": "Dec 28 close", "price": 1134000, "breakout": 1267000, "bword": "Not broken yet:", "lo": 1101000, "hi": 1245000,
+    "stop": 1061280, "sword": "Stop", "zone": "Watch zone (before breakout)", "note": "No breakout yet, so no entry signal"
+  }
+}
