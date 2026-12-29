@@ -33,5 +33,23 @@
     "sword": "Stop",
     "zone": "Watch zone",
     "note": "No breakout yet, so no entry signal"
+  },
+  "arm-stock-breakout-57-percent-below-high": {
+    "name": "Arm",
+    "code": "ARM",
+    "currency": "$",
+    "decimals": 2,
+    "badge": "Dec 28, 2026",
+    "fact": "2.2x volume · Still -57%",
+    "day": "Dec 28 close",
+    "price": 187.12,
+    "breakout": 185.87,
+    "bword": "Broken Dec 17:",
+    "lo": 148.69,
+    "hi": 156.95,
+    "stop": 142.56,
+    "sword": "Stop",
+    "zone": "Pullback zone",
+    "note": "Breakout is being tested. Price is above the pullback zone"
   }
 }
