@@ -51,5 +51,23 @@
     "sword": "Stop",
     "zone": "Pullback zone",
     "note": "Breakout is being tested. Price is above the pullback zone"
+  },
+  "boeing-stock-falling-channel-breakout": {
+    "name": "Boeing",
+    "code": "BA",
+    "currency": "$",
+    "decimals": 2,
+    "badge": "Dec 30, 2026",
+    "fact": "Falling channel · -36%",
+    "day": "Dec 30 close",
+    "price": 160.59,
+    "breakout": 177.8,
+    "bword": "Resistance, not broken:",
+    "lo": 147.97,
+    "hi": 156.34,
+    "stop": 145.98,
+    "sword": "Stop",
+    "zone": "Watch zone",
+    "note": "Channel top line $165.93. No breakout yet"
   }
 }
