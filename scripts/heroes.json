@@ -69,5 +69,23 @@
     "sword": "Stop",
     "zone": "Watch zone",
     "note": "Channel top line $165.93. No breakout yet"
+  },
+  "lululemon-stock-down-81-percent-watch-zone": {
+    "name": "Lululemon",
+    "code": "LULU",
+    "currency": "$",
+    "decimals": 2,
+    "badge": "Dec 31, 2026",
+    "fact": "Stock -81% · P/E 8.7x",
+    "day": "Dec 31 close",
+    "price": 98.66,
+    "breakout": 100.75,
+    "bword": "Resistance, not broken:",
+    "lo": 87.81,
+    "hi": 92.37,
+    "stop": 86.01,
+    "sword": "Stop",
+    "zone": "Watch zone",
+    "note": "No breakout yet, so no entry signal"
   }
 }
