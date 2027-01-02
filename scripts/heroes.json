@@ -87,5 +87,23 @@
     "sword": "Stop",
     "zone": "Watch zone",
     "note": "No breakout yet, so no entry signal"
+  },
+  "servicenow-stock-down-65-percent-watch-zone": {
+    "name": "ServiceNow",
+    "code": "NOW",
+    "currency": "$",
+    "decimals": 2,
+    "badge": "Dec 31, 2026",
+    "fact": "Stock -65% · Sales +21%",
+    "day": "Dec 31 close",
+    "price": 81.63,
+    "breakout": 81.72,
+    "bword": "Resistance, not broken:",
+    "lo": 74.24,
+    "hi": 79.49,
+    "stop": 72.62,
+    "sword": "Stop",
+    "zone": "Watch zone",
+    "note": "No breakout yet, so no entry signal"
   }
 }

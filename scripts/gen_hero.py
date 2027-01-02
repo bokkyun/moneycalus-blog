@@ -65,7 +65,7 @@ def draw(c, out):
         d.text((760, a + h * p1), c["zone"], font=font(int(min(36, h * .24))), fill=INK, anchor="mm")
         d.text((760, a + h * p2), rng, font=font(int(min(54, h * .36))), fill=BLUE, anchor="mm")
     dashed(d, by, "#857d70", 5)
-    d.text((AX + 14, by - 24 if (py > by or by - py > 74) else by + 24), f'{c["bword"]} {m(c["breakout"])}', font=font(27), fill=GREY, anchor="lm")
+    d.text((AX + 14, by - 24 if (py - by > 40 or by - py > 74 or (inside and py > by)) else by + 24), f'{c["bword"]} {m(c["breakout"])}', font=font(27), fill=GREY, anchor="lm")
     dashed(d, y(c["stop"]), RED, 7, 940)
     pill(d, RIGHT, y(c["stop"]), f'{c["sword"]} {m(c["stop"])}', RED, "white", 27, "r")
     ptxt = f'{c["day"]} {m(c["price"])}'
